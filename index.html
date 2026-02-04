@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Waste Segregation Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game-container">
+  <h1>♻ Waste Segregation Game</h1>
+  <p class="subtitle">Tap the correct bin</p>
+
+  <div id="item">🍌</div>
+
+  <div class="bins">
+    <div class="bin wet" onclick="checkAnswer('wet')">
+      🟢<br>Wet
+    </div>
+    <div class="bin dry" onclick="checkAnswer('dry')">
+      🔵<br>Dry
+    </div>
+    <div class="bin hazard" onclick="checkAnswer('hazard')">
+      🔴<br>Hazard
+    </div>
+  </div>
+
+  <p id="result"></p>
+  <p id="score">Score: 0</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
